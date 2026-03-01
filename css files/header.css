@@ -1,0 +1,49 @@
+/*header styles */
+.header {
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  height: 50px;
+  background-color: #FFF8F0;
+  color: #4B2E2B;
+  
+}
+.logo {
+  width: 100px;
+  height: 40px;
+  object-fit: cover;
+  object-position: center;
+  justify-content: center;
+  align-items: center;
+  margin-top: auto;
+}
+
+.header-mid {
+  display: flex;
+  flex-direction: row;
+  gap: 20px;
+  align-items: center;
+  margin-right: auto;
+  margin-left: auto;
+}
+.header-right {
+  display: flex;
+  flex-direction: row;
+  width: auto;
+  gap: 20px;
+}
+.header-right img {
+  width: 24px;
+  height: 24px;
+  object-fit: cover;
+  object-position: center;
+  cursor: pointer;
+}
+.header-mid div{
+  transition: all 0.3s ease;
+  cursor: pointer;
+}
+/*animations and responsiveness*/
+.header-mid div:hover{
+  transform: scale(1.5);
+}

@@ -1,0 +1,96 @@
+/*styles for product sections*/
+/* PRODUCTS SECTION */
+
+.products-section {
+  padding: 80px 20px;
+  background-color: #fdfdfd;
+  text-align: center;
+}
+
+.section-subtitle {
+  font-family: "Birthstone", cursive;
+  font-size: 30px;
+  color: #c9a227;
+  margin-bottom: 0px;
+}
+
+.section-title {
+  font-size: 36px;
+  letter-spacing: 4px;
+  margin-bottom: 40px;
+  margin-top: 10px;
+}
+
+/* Grid Layout */
+
+.products-grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 50px;
+  max-width: 1200px;
+  margin: auto;
+}
+
+/* Product Card */
+
+.product-card {
+  text-align: center;
+  transition: transform 0.3s ease;
+  background-color: #F6E7D8;
+  border-radius: 5px;
+  padding-bottom: 5px;
+}
+
+.product-card:hover {
+  transform: translateY(-8px);
+  background-color: rgb(245, 245, 245);
+}
+
+/* Images */
+
+.product-card img {
+  width: 100%;
+  max-width: 180px;
+  height: 180px;
+  object-fit: contain;
+  margin-bottom: 20px;
+}
+
+/* Text Styling */
+.products-section-description{
+  font-family: "Birthstone", cursive;
+  font-size: 30px;
+  margin-bottom: 20px;
+}
+.product-name {
+  font-weight: bold;
+  font-size: 15px;
+  letter-spacing: 1px;
+  margin-bottom: 5px;
+}
+
+.product-category {
+  font-size: 13px;
+  color: gray;
+  margin-bottom: 5px;
+}
+
+.product-price {
+  font-size: 14px;
+  font-weight: bold;
+  color: #c9a227;
+}
+
+/* Responsive */
+
+@media (max-width: 900px) {
+  .products-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (max-width: 600px) {
+  .products-grid {
+    grid-template-columns: 1fr;
+  }
+}

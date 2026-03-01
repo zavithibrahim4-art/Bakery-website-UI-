@@ -1,0 +1,51 @@
+/*categories styles*/
+.categories {
+  display: flex;
+  flex-wrap: wrap;
+  width: 100%;
+  justify-content: space-around;
+  gap: 40px;
+  margin: 50px 0px 70px 0px;
+  background-color: #c97a40;
+  color: #4b2e2b;
+  padding: 20px 0px;
+}
+.menu img {
+  width: 100%;
+  max-width: 350px;
+  height: 300px;
+  object-fit: cover;
+  object-position: center;
+}
+.menu {
+  display: flex;
+  align-items: center;
+  flex-direction: column;
+  text-align: center;
+  max-width: 350px;
+}
+.name {
+  margin-top: 10px;
+  font-size: 25px;
+  font-weight: bolder;
+}
+.description {
+  font-family: "Birthstone", cursive;
+  font-size: 20px;
+}
+.read-more {
+  margin-top: 10px;
+  color: #f6e7d8;
+}
+.ul {
+  background-color: #f6e7d8;
+  width: 30px;
+  height: 2px;
+  border-radius: 50%;
+}
+.read-more:hover{
+  .ul {
+  width: 96px;
+}
+
+}
